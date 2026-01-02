@@ -1,0 +1,615 @@
+[09:55:14] [ServerMain/INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.1+8-LTS; Microsoft Microsoft-12574222) on Linux 6.8.0-1030-azure (amd64)
+[09:55:14] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.11-54-main@6da8af7 (2025-12-23T19:13:29Z) for Minecraft 1.21.11
+[09:55:14] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[09:55:17] [ServerMain/INFO]: [PluginInitializerManager] Initialized 2 plugins
+[09:55:17] [ServerMain/INFO]: [PluginInitializerManager] Paper plugins (1):
+ - Veinminer (2.5.3)
+[09:55:17] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (1):
+ - Chunky (1.4.40)
+[09:55:21] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[09:55:23] [ServerMain/INFO]: Loaded 1470 recipes
+[09:55:23] [ServerMain/INFO]: Loaded 1584 advancements
+[09:55:23] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[09:55:24] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 314.7ms
+[09:55:24] [Server thread/INFO]: Starting minecraft server version 1.21.11
+[09:55:24] [Server thread/INFO]: Loading properties
+[09:55:24] [Server thread/INFO]: This server is running Paper version 1.21.11-54-main@6da8af7 (2025-12-23T19:13:29Z) (Implementing API version 1.21.11-R0.1-SNAPSHOT)
+[09:55:24] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[09:55:24] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[09:55:24] [Server thread/INFO]: Using 4 threads for Netty based IO
+[09:55:24] [Server thread/INFO]: [MoonriseCommon] Paper is using 1 worker threads, 1 I/O threads
+[09:55:24] [Server thread/INFO]: Default game type: SURVIVAL
+[09:55:24] [Server thread/INFO]: Generating keypair
+[09:55:24] [Server thread/INFO]: Starting Minecraft server on *:25565
+[09:55:25] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[09:55:25] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
+[09:55:25] [Server thread/INFO]: [Veinminer] Loading server plugin Veinminer v2.5.3
+[09:55:25] [Server thread/INFO]: [Veinminer] Detected platform: Paper
+[09:55:25] [Server thread/INFO]: [Chunky] Loading server plugin Chunky v1.4.40
+[09:55:25] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[09:55:25] [Server thread/INFO]: [Veinminer] Enabling Veinminer v2.5.3
+[09:55:25] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[09:55:25] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[09:55:25] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[09:55:25] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[09:55:25] [Server thread/INFO]: Preparing level "world"
+[09:55:25] [Server thread/INFO]: [ca.spottedleaf.moonrise.common.util.MoonriseConstants] NUMA enable flag is not set; however there is NUMA interaction support for this OS.
+[09:55:25] [Server thread/INFO]: [ca.spottedleaf.moonrise.common.util.MoonriseConstants] Detected 1 NUMA nodes.
+[09:55:26] [DefaultDispatcher-worker-1/INFO]: [VeinminerUpdater] veinminer is up to date
+[09:55:26] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:overworld'...
+[09:55:26] [Server thread/INFO]: Preparing spawn area: 100%
+[09:55:26] [Server thread/INFO]: Prepared spawn area in 1 ms
+[09:55:26] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:the_nether'...
+[09:55:26] [Server thread/INFO]: Preparing spawn area: 100%
+[09:55:26] [Server thread/INFO]: Prepared spawn area in 3 ms
+[09:55:26] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:the_end'...
+[09:55:26] [Server thread/INFO]: Prepared spawn area in 1 ms
+[09:55:26] [Server thread/INFO]: Done preparing level "world" (0.777s)
+[09:55:26] [Server thread/INFO]: [Chunky] Enabling Chunky v1.4.40
+[09:55:26] [Server thread/INFO]: [spark] Starting background profiler...
+[09:55:27] [Server thread/INFO]: Running delayed init tasks
+[09:55:27] [Server thread/INFO]: Done (15.371s)! For help, type "help"
+[10:06:14] [Server thread/INFO]: The difficulty has been set to Hard
+[10:06:49] [User Authenticator #0/INFO]: UUID of player BlueNigga16 is ea188f7b-d3dd-3943-ac52-8a77321ba7a2
+[10:06:53] [Server thread/INFO]: BlueNigga16 joined the game
+[10:06:53] [Server thread/INFO]: BlueNigga16[/100.118.81.90:51007] logged in with entity id 30 at ([world]-439.60602881656223, 69.9375, 246.7079741191781)
+[10:07:23] [Server thread/INFO]: BlueNigga16 was kicked due to keepalive timeout!
+[10:07:23] [Server thread/INFO]: BlueNigga16 lost connection: Timed out
+[10:07:23] [Server thread/INFO]: BlueNigga16 left the game
+[10:07:27] [Server thread/INFO]: Gamerule keep_inventory is now set to: true
+[10:07:32] [User Authenticator #0/INFO]: UUID of player BlueNigga16 is ea188f7b-d3dd-3943-ac52-8a77321ba7a2
+[10:07:33] [Server thread/INFO]: BlueNigga16 joined the game
+[10:07:33] [Server thread/INFO]: BlueNigga16[/100.118.81.90:51029] logged in with entity id 278 at ([world]-439.60602881656223, 69.9375, 246.7079741191781)
+[10:07:36] [User Authenticator #0/INFO]: UUID of player Dawood1421 is f4e4e5ad-71f0-3775-ae61-b5e38c3d930f
+[10:07:41] [Server thread/INFO]: Dawood1421 joined the game
+[10:07:41] [Server thread/INFO]: Dawood1421[/100.125.63.76:54977] logged in with entity id 304 at ([world]-594.3955355245508, 64.0, 402.9266444174594)
+[10:08:03] [Server thread/INFO]: BlueNigga16 was kicked due to keepalive timeout!
+[10:08:03] [Server thread/INFO]: BlueNigga16 lost connection: Timed out
+[10:08:04] [Server thread/INFO]: BlueNigga16 left the game
+[10:08:05] [Netty Epoll IO #1/WARN]: Failed to deliver packet, sending fallback clientbound/minecraft:system_chat
+io.netty.channel.StacklessClosedChannelException
+	at io.netty.channel.AbstractChannel.close(ChannelPromise)(Unknown Source) ~[netty-transport-4.2.7.Final.jar:4.2.7.Final]
+[10:08:05] [Netty Epoll IO #1/WARN]: Failed to deliver packet, sending fallback clientbound/minecraft:system_chat
+io.netty.channel.StacklessClosedChannelException
+	at io.netty.channel.AbstractChannel.close(ChannelPromise)(Unknown Source) ~[netty-transport-4.2.7.Final.jar:4.2.7.Final]
+[10:08:21] [User Authenticator #0/INFO]: UUID of player BlueNigga16 is ea188f7b-d3dd-3943-ac52-8a77321ba7a2
+[10:08:21] [Server thread/INFO]: BlueNigga16 joined the game
+[10:08:21] [Server thread/INFO]: BlueNigga16[/100.118.81.90:51049] logged in with entity id 529 at ([world]-439.60602881656223, 69.9375, 246.7079741191781)
+[10:08:24] [Server thread/INFO]: Villager Villager['Villager'/3, uuid='4e56f42b-1d46-4f53-843b-a6efafa54c80', l='ServerLevel[world]', x=-467.30, y=66.00, z=222.30, cpos=[-30, 13], tl=1558, v=true] died, message: 'Villager was slain by Zombie'
+[10:08:27] [Server thread/INFO]: Villager Villager['Librarian'/10, uuid='8f026f5c-1a4d-4dcb-abe6-f88f9676d033', l='ServerLevel[world]', x=-463.50, y=66.00, z=222.49, cpos=[-29, 13], tl=1642, v=true] died, message: 'Librarian was slain by Zombie'
+[10:13:59] [User Authenticator #1/INFO]: UUID of player HassanSan is 57bdbb74-5637-3919-90e2-57e40b4b0a7a
+[10:14:00] [Server thread/INFO]: HassanSan joined the game
+[10:14:00] [Server thread/INFO]: HassanSan[/100.73.124.28:13474] logged in with entity id 1833 at ([world]-459.7506939088699, 66.0, 224.49376384724917)
+[10:14:49] [Server thread/INFO]: HassanSan lost connection: Disconnected
+[10:14:49] [Server thread/INFO]: HassanSan left the game
+[10:17:53] [User Authenticator #2/INFO]: UUID of player HassanSan is 57bdbb74-5637-3919-90e2-57e40b4b0a7a
+[10:17:54] [Server thread/INFO]: HassanSan joined the game
+[10:17:54] [Server thread/INFO]: HassanSan[/100.73.124.28:13803] logged in with entity id 2372 at ([world]-459.7506939088699, 66.0, 224.49376384724917)
+[10:18:08] [Async Chat Thread - #0/INFO]: [Not Secure] <HassanSan> wasiq
+[10:19:03] [Async Chat Thread - #0/INFO]: [Not Secure] <Dawood1421> bc wasiq kya kar rha
+[10:19:24] [Async Chat Thread - #0/INFO]: [Not Secure] <Dawood1421> mere ghar k neeche hole bana dia
+[10:19:31] [Async Chat Thread - #0/INFO]: [Not Secure] <BlueNigga16> dont worry about it
+[10:20:05] [Server thread/INFO]: BlueNigga16 fell from a high place
+[10:20:15] [Async Chat Thread - #0/INFO]: [Not Secure] <HassanSan> wasiq
+[10:20:39] [Async Chat Thread - #0/INFO]: [Not Secure] <BlueNigga16> ?
+[10:20:47] [Async Chat Thread - #0/INFO]: [Not Secure] <HassanSan> 1 cookes stack 3 diamonds
+[10:20:54] [Async Chat Thread - #0/INFO]: [Not Secure] <HassanSan> 2 cooked stack 5 diamonds
+[10:21:03] [Async Chat Thread - #0/INFO]: [Not Secure] <BlueNigga16> pass
+[10:21:20] [Async Chat Thread - #0/INFO]: [Not Secure] <HassanSan> counter offer?
+[10:21:30] [Async Chat Thread - #0/INFO]: [Not Secure] <HassanSan> Dawood wbu
+[10:21:47] [Async Chat Thread - #0/INFO]: [Not Secure] <Dawood1421> koi kam ki cheez bech
+[10:21:58] [Async Chat Thread - #0/INFO]: [Not Secure] <HassanSan> cooked food ni chahiye?
+[10:22:24] [Async Chat Thread - #0/INFO]: [Not Secure] <Dawood1421> 2 stack of cooked food?
+[10:22:29] [Async Chat Thread - #0/INFO]: [Not Secure] <HassanSan> hm
+[10:22:33] [Async Chat Thread - #0/INFO]: [Not Secure] <HassanSan> 5 diamonds
+[10:22:38] [Async Chat Thread - #0/INFO]: [Not Secure] <Dawood1421> hmmm
+[10:22:44] [Async Chat Thread - #0/INFO]: [Not Secure] <Dawood1421> 4
+[10:22:58] [Async Chat Thread - #0/INFO]: [Not Secure] <HassanSan> nigga 1 stack 3 ka 2 5 ke
+[10:23:14] [Async Chat Thread - #0/INFO]: [Not Secure] <Dawood1421> ok
+[10:23:25] [Async Chat Thread - #0/INFO]: [Not Secure] <Dawood1421> 2 stack
+[10:23:32] [Async Chat Thread - #0/INFO]: [Not Secure] <HassanSan> de diamonds
+[10:23:42] [Async Chat Thread - #0/INFO]: [Not Secure] <Dawood1421> ja abhi baad me
+[10:23:49] [Async Chat Thread - #0/INFO]: [Not Secure] <HassanSan> me abhi laya hu
+[10:24:40] [Async Chat Thread - #0/INFO]: [Not Secure] <Dawood1421> food konsa hai
+[10:25:05] [Async Chat Thread - #0/INFO]: [Not Secure] <Dawood1421> 2 stack poore nai
+[10:25:12] [Async Chat Thread - #0/INFO]: [Not Secure] <Dawood1421> 4 diamond hi milne
+[10:25:29] [Async Chat Thread - #0/INFO]: [Not Secure] <HassanSan> ckeck lar poore he
+[10:25:39] [Async Chat Thread - #0/INFO]: [Not Secure] <Dawood1421> villager ki fee
+[10:25:51] [Async Chat Thread - #0/INFO]: [Not Secure] <HassanSan> wo de di thi
+[10:26:59] [Async Chat Thread - #2/INFO]: [Not Secure] <BlueNigga16> stonecutter kidhar hai
+[10:29:07] [Async Chat Thread - #4/INFO]: [Not Secure] <BlueNigga16> nigero
+[10:29:12] [Async Chat Thread - #4/INFO]: [Not Secure] <BlueNigga16> bana lio phir bridge khudi
+[10:29:22] [Async Chat Thread - #4/INFO]: [Not Secure] <HassanSan> nigga ghar me he
+[10:29:26] [Async Chat Thread - #4/INFO]: [Not Secure] <HassanSan> 1st floor par
+[10:29:38] [Async Chat Thread - #4/INFO]: [Not Secure] <BlueNigga16> ab yaad aya reply bhi dena tha
+[10:29:56] [Async Chat Thread - #4/INFO]: [Not Secure] <HassanSan> dawood
+[10:30:04] [Async Chat Thread - #4/INFO]: [Not Secure] <BlueNigga16> 2 bridge banane hain?
+[10:30:13] [Async Chat Thread - #4/INFO]: [Not Secure] <BlueNigga16> aik village ka aik david ke ghar ka
+[10:30:18] [Async Chat Thread - #4/INFO]: [Not Secure] <HassanSan> teri marzi
+[10:30:26] [Async Chat Thread - #4/INFO]: [Not Secure] <HassanSan> chutiye dawood idhar aa
+[10:31:15] [Async Chat Thread - #4/INFO]: [Not Secure] <HassanSan> dawood
+[10:31:21] [Async Chat Thread - #4/INFO]: [Not Secure] <Dawood1421> me nether me hu
+[10:31:29] [Async Chat Thread - #4/INFO]: [Not Secure] <HassanSan> villager breeder ni banana?
+[10:31:36] [Async Chat Thread - #4/INFO]: [Not Secure] <HassanSan> me xp farm banane ja raha
+[10:32:28] [Async Chat Thread - #4/INFO]: [Not Secure] <Dawood1421> tum apna bana lo me jonse villager jama kiye unko ape ghar ka pass le k banao ga
+[10:32:47] [Async Chat Thread - #4/INFO]: [Not Secure] <HassanSan> village me hi ek bara sa bana lete
+[10:32:56] [Async Chat Thread - #4/INFO]: [Not Secure] <HassanSan> trading hall aur breeder dono
+[10:33:09] [Async Chat Thread - #4/INFO]: [Not Secure] <HassanSan> village ko flat karte
+[10:37:04] [Async Chat Thread - #6/INFO]: [Not Secure] <HassanSan> yaaar ye iske infect ksine kiya
+[10:38:47] [Server thread/INFO]: Dawood1421 issued server command: /gamerule keep_inventory true
+[10:38:47] [Server thread/INFO]: [Dawood1421: Gamerule keep_inventory is now set to: true]
+[10:38:57] [Server thread/INFO]: Dawood1421 tried to swim in lava
+[10:39:07] [Async Chat Thread - #8/INFO]: [Not Secure] <HassanSan> dawood tu solo hi khel leta phir
+[10:39:16] [Async Chat Thread - #8/INFO]: [Not Secure] <Dawood1421> itna trash spawn hai nether ka
+[10:41:09] [Async Chat Thread - #10/INFO]: [Not Secure] <BlueNigga16> khud soch ke banana bara wakht hai
+[10:41:14] [Async Chat Thread - #10/INFO]: [Not Secure] <BlueNigga16> kuch bhi piyara ni lagta lol
+[10:43:30] [Server thread/INFO]: Dawood1421 issued server command: /veinminer blocks add minecraft:oak_stairs
+[10:46:30] [Async Chat Thread - #12/INFO]: [Not Secure] <BlueNigga16> hassan sai lag rha abhi tak?
+[10:46:36] [Async Chat Thread - #12/INFO]: [Not Secure] <HassanSan> fr
+[10:46:38] [Async Chat Thread - #12/INFO]: [Not Secure] <HassanSan> sai lag raha
+[10:50:11] [Server thread/INFO]: Dawood1421 has made the advancement [Voluntary Exile]
+[10:52:08] [User Authenticator #3/INFO]: UUID of player Xninja is 6dfa9176-b533-3ce1-8bb4-7107014223c4
+[10:52:10] [Server thread/INFO]: Xninja joined the game
+[10:52:10] [Server thread/INFO]: Xninja[/100.68.194.90:50730] logged in with entity id 12877 at ([world]-450.32520712713665, 73.0, 249.72164505106198)
+[10:52:19] [Async Chat Thread - #14/INFO]: [Not Secure] <HassanSan> aa geya mera dost
+[10:52:25] [Async Chat Thread - #14/INFO]: [Not Secure] <BlueNigga16> to is bridge ke badle mere kya benefits hain
+[10:52:38] [Async Chat Thread - #14/INFO]: [Not Secure] <BlueNigga16> koi tax me concession type shi kro
+[10:52:46] [Async Chat Thread - #14/INFO]: [Not Secure] <Dawood1421> tax
+[10:52:55] [Async Chat Thread - #14/INFO]: [Not Secure] <Xninja> niggas banda bula hi leta
+[10:53:53] [Async Chat Thread - #14/INFO]: [Not Secure] <HassanSan> acha suno
+[10:54:09] [Async Chat Thread - #14/INFO]: [Not Secure] <HassanSan> dawood ke bara sa breeder aur trading hall village me bana ya alag alag
+[10:54:29] [Async Chat Thread - #15/INFO]: [Not Secure] <HassanSan> ek banae to resources waghera me de deta aur xp farm shuru karta
+[10:54:40] [Async Chat Thread - #15/INFO]: [Not Secure] <HassanSan> koi tax ni uspar
+[10:54:52] [Async Chat Thread - #15/INFO]: [Not Secure] <HassanSan> bata
+[10:56:04] [Async Chat Thread - #16/INFO]: [Not Secure] <Xninja> im here to help
+[10:56:12] [Async Chat Thread - #16/INFO]: [Not Secure] <BlueNigga16> tere bas ki ni
+[10:57:01] [Async Chat Thread - #16/INFO]: [Not Secure] <Dawood1421> carrot le k a
+[10:58:28] [Async Chat Thread - #18/INFO]: [Not Secure] <HassanSan> ahmed
+[10:58:33] [Async Chat Thread - #18/INFO]: [Not Secure] <Xninja> g jan
+[10:58:38] [Async Chat Thread - #18/INFO]: [Not Secure] <HassanSan> apa helmet leggings aur boots de
+[10:58:46] [Async Chat Thread - #18/INFO]: [Not Secure] <Xninja> sus
+[10:58:48] [Async Chat Thread - #18/INFO]: [Not Secure] <HassanSan> trsut
+[10:59:01] [Async Chat Thread - #18/INFO]: [Not Secure] <HassanSan> dawood carrots lata me
+[10:59:29] [Async Chat Thread - #18/INFO]: [Not Secure] <BlueNigga16> dawood jab lava me gira tha to saman paas rha ke nai/
+[10:59:31] [Async Chat Thread - #18/INFO]: [Not Secure] <HassanSan> repair kar diye
+[10:59:44] [Async Chat Thread - #18/INFO]: [Not Secure] <Dawood1421> pass hi tha
+[10:59:52] [Async Chat Thread - #18/INFO]: [Not Secure] <BlueNigga16> ye kya bakchodi hai
+[10:59:55] [Async Chat Thread - #18/INFO]: [Not Secure] <BlueNigga16> mera jata
+[10:59:58] [Server thread/INFO]: BlueNigga16 lost connection: Disconnected
+[10:59:58] [Server thread/INFO]: BlueNigga16 left the game
+[11:00:06] [User Authenticator #4/INFO]: UUID of player BlueNigga16 is ea188f7b-d3dd-3943-ac52-8a77321ba7a2
+[11:00:11] [Server thread/INFO]: BlueNigga16 joined the game
+[11:00:11] [Server thread/INFO]: BlueNigga16[/100.118.81.90:51567] logged in with entity id 14915 at ([world]-439.92086372722065, 63.0, 324.6631584021217)
+[11:00:19] [Async Chat Thread - #18/INFO]: [Not Secure] <HassanSan> dawood bata phir kiya karna
+[11:00:25] [Async Chat Thread - #18/INFO]: [Not Secure] <BlueNigga16> kya bola?
+[11:00:34] [Async Chat Thread - #18/INFO]: [Not Secure] <Dawood1421> bed
+[11:00:43] [Server thread/INFO]: BlueNigga16 was kicked due to keepalive timeout!
+[11:00:43] [Server thread/INFO]: BlueNigga16 lost connection: Timed out
+[11:00:43] [Server thread/INFO]: BlueNigga16 left the game
+[11:00:44] [Async Chat Thread - #18/INFO]: [Not Secure] <HassanSan> me lata
+[11:00:55] [Server thread/INFO]: Xninja was kicked due to keepalive timeout!
+[11:00:55] [Server thread/INFO]: Xninja lost connection: Timed out
+[11:00:55] [Server thread/INFO]: Xninja left the game
+[11:01:10] [User Authenticator #5/INFO]: UUID of player BlueNigga16 is ea188f7b-d3dd-3943-ac52-8a77321ba7a2
+[11:01:11] [Server thread/INFO]: BlueNigga16 joined the game
+[11:01:11] [Server thread/INFO]: BlueNigga16[/100.118.81.90:51590] logged in with entity id 15142 at ([world]-458.2421802747464, 62.58425771391572, 350.58105587441327)
+[11:01:28] [User Authenticator #5/INFO]: UUID of player Xninja is 6dfa9176-b533-3ce1-8bb4-7107014223c4
+[11:01:28] [Server thread/INFO]: Xninja joined the game
+[11:01:28] [Server thread/INFO]: Xninja[/100.68.194.90:63921] logged in with entity id 15192 at ([world]-468.12798812564444, 65.0, 242.57114062417966)
+[11:01:29] [Async Chat Thread - #18/INFO]: [Not Secure] <HassanSan> dawood kidhar he?
+[11:01:54] [Async Chat Thread - #18/INFO]: [Not Secure] <BlueNigga16> bridge me koi changes krne to bata do abhi
+[11:02:13] [Async Chat Thread - #18/INFO]: [Not Secure] <Xninja> dubara bana pick wood sw
+[11:02:18] [Async Chat Thread - #18/INFO]: [Not Secure] <Xninja> pink
+[11:02:31] [Async Chat Thread - #18/INFO]: [Not Secure] <HassanSan> bc me keh raha idhar aa
+[11:02:37] [Async Chat Thread - #18/INFO]: [Not Secure] <HassanSan> dawood
+[11:03:02] [Async Chat Thread - #18/INFO]: [Not Secure] <HassanSan> idhar aa bkl
+[11:03:10] [Async Chat Thread - #18/INFO]: [Not Secure] <Dawood1421> bed poore ho gaye hai
+[11:03:50] [Async Chat Thread - #18/INFO]: [Not Secure] <Dawood1421> ahmed harami apna horse chala
+[11:04:07] [Async Chat Thread - #18/INFO]: [Not Secure] <Xninja> tera kya jaa raha
+[11:04:11] [Async Chat Thread - #18/INFO]: [Not Secure] <Dawood1421> bkl
+[11:04:16] [Async Chat Thread - #18/INFO]: [Not Secure] <Xninja> bichare ko walk kara raha
+[11:04:19] [Async Chat Thread - #18/INFO]: [Not Secure] <HassanSan> chutiye aur laga
+[11:04:21] [Async Chat Thread - #18/INFO]: [Not Secure] <Dawood1421> bola hai bed poore ho hagaye
+[11:04:48] [Async Chat Thread - #18/INFO]: [Not Secure] <HassanSan> wasiq is chest me rakh de beed
+[11:05:01] [Server thread/INFO]: BlueNigga16 was slain by Iron Golem
+[11:05:22] [Async Chat Thread - #18/INFO]: [Not Secure] <Xninja> mujhe bata kya karon mai
+[11:05:28] [Async Chat Thread - #18/INFO]: [Not Secure] <BlueNigga16> dem
+[11:05:30] [Async Chat Thread - #18/INFO]: [Not Secure] <Xninja> bored as fok
+[11:05:55] [Server thread/INFO]: BlueNigga16 was kicked due to keepalive timeout!
+[11:05:55] [Server thread/INFO]: BlueNigga16 lost connection: Timed out
+[11:05:55] [Server thread/INFO]: BlueNigga16 left the game
+[11:06:08] [Async Chat Thread - #18/INFO]: [Not Secure] <HassanSan> aa mob farm banate'
+[11:06:12] [Async Chat Thread - #18/INFO]: [Not Secure] <Xninja> mai trash bin laga hua idhar
+[11:06:15] [Async Chat Thread - #18/INFO]: [Not Secure] <HassanSan> spawner ka mijhe pata'
+[11:06:24] [Async Chat Thread - #18/INFO]: [Not Secure] <Xninja> aja
+[11:06:33] [User Authenticator #6/INFO]: UUID of player BlueNigga16 is ea188f7b-d3dd-3943-ac52-8a77321ba7a2
+[11:06:33] [Server thread/INFO]: BlueNigga16 joined the game
+[11:06:33] [Server thread/INFO]: BlueNigga16[/100.118.81.90:51659] logged in with entity id 16172 at ([world]-444.5360496307073, 64.16912552244726, 322.3048626803335)
+[11:07:06] [Server thread/INFO]: BlueNigga16 was kicked due to keepalive timeout!
+[11:07:06] [Server thread/INFO]: BlueNigga16 lost connection: Timed out
+[11:07:06] [Server thread/INFO]: BlueNigga16 left the game
+[11:07:53] [User Authenticator #7/INFO]: UUID of player BlueNigga16 is ea188f7b-d3dd-3943-ac52-8a77321ba7a2
+[11:07:53] [Server thread/INFO]: BlueNigga16 joined the game
+[11:07:53] [Server thread/INFO]: BlueNigga16[/100.118.81.90:51680] logged in with entity id 16572 at ([world]-442.03731098103447, 65.41680087548005, 307.88048910729606)
+[11:08:25] [Server thread/INFO]: BlueNigga16 was kicked due to keepalive timeout!
+[11:08:25] [Server thread/INFO]: BlueNigga16 lost connection: Timed out
+[11:08:25] [Server thread/INFO]: BlueNigga16 left the game
+[11:08:44] [User Authenticator #7/INFO]: UUID of player BlueNigga16 is ea188f7b-d3dd-3943-ac52-8a77321ba7a2
+[11:08:45] [Server thread/INFO]: BlueNigga16 joined the game
+[11:08:45] [Server thread/INFO]: BlueNigga16[/100.118.81.90:51691] logged in with entity id 16890 at ([world]-438.5138080744438, 64.33453597274637, 374.7194254524862)
+[11:09:17] [Server thread/INFO]: BlueNigga16 was kicked due to keepalive timeout!
+[11:09:17] [Server thread/INFO]: BlueNigga16 lost connection: Timed out
+[11:09:17] [Server thread/INFO]: BlueNigga16 left the game
+[11:10:12] [Async Chat Thread - #20/INFO]: [Not Secure] <Xninja> chal
+[11:10:28] [User Authenticator #8/INFO]: UUID of player BlueNigga16 is ea188f7b-d3dd-3943-ac52-8a77321ba7a2
+[11:10:29] [Server thread/INFO]: BlueNigga16 joined the game
+[11:10:29] [Server thread/INFO]: BlueNigga16[/100.118.81.90:51737] logged in with entity id 17211 at ([world]-438.65594195651806, 72.0625, 393.6735240118228)
+[11:10:33] [Async Chat Thread - #20/INFO]: [Not Secure] <HassanSan> ek minute me aata census wale ae he
+[11:10:46] [Async Chat Thread - #20/INFO]: [Not Secure] <HassanSan> ahmed tu koi video dhoond aaur resources check kar
+[11:10:51] [Async Chat Thread - #20/INFO]: [Not Secure] <HassanSan> wo jama kar
+[11:10:51] [Async Chat Thread - #20/INFO]: [Not Secure] <Xninja> basement wale bacho ka bhi likhwa dio
+[11:11:01] [Server thread/INFO]: BlueNigga16 was kicked due to keepalive timeout!
+[11:11:01] [Server thread/INFO]: BlueNigga16 lost connection: Timed out
+[11:11:01] [Server thread/INFO]: BlueNigga16 left the game
+[11:11:20] [Async Chat Thread - #20/INFO]: [Not Secure] <Xninja> xp farm ke liye video dhundu?
+[11:11:43] [User Authenticator #9/INFO]: UUID of player BlueNigga16 is ea188f7b-d3dd-3943-ac52-8a77321ba7a2
+[11:11:44] [Server thread/INFO]: BlueNigga16 joined the game
+[11:11:44] [Server thread/INFO]: BlueNigga16[/100.118.81.90:51742] logged in with entity id 17470 at ([world]-423.92500001192093, 73.00133597911214, 393.1422917067794)
+[11:12:18] [Server thread/INFO]: BlueNigga16 was kicked due to keepalive timeout!
+[11:12:18] [Server thread/INFO]: BlueNigga16 lost connection: Timed out
+[11:12:18] [Server thread/INFO]: BlueNigga16 left the game
+[11:12:24] [Async Chat Thread - #22/INFO]: [Not Secure] <Dawood1421> hassan harami farmers kidher hai
+[11:13:09] [User Authenticator #10/INFO]: UUID of player BlueNigga16 is ea188f7b-d3dd-3943-ac52-8a77321ba7a2
+[11:13:11] [Server thread/INFO]: BlueNigga16 joined the game
+[11:13:11] [Server thread/INFO]: BlueNigga16[/100.118.81.90:51757] logged in with entity id 17815 at ([world]-440.0374996223791, 72.0625, 392.38727280134236)
+[11:13:40] [Async Chat Thread - #24/INFO]: [Not Secure] <BlueNigga16> anna lag ho rha. sirf ingame
+[11:13:58] [Server thread/INFO]: Xninja was slain by BlueNigga16
+[11:14:32] [Server thread/INFO]: BlueNigga16 was kicked due to keepalive timeout!
+[11:14:32] [Server thread/INFO]: BlueNigga16 lost connection: Timed out
+[11:14:32] [Server thread/INFO]: BlueNigga16 left the game
+[11:14:38] [Server thread/INFO]: Xninja was kicked due to keepalive timeout!
+[11:14:38] [Server thread/INFO]: Xninja lost connection: Timed out
+[11:14:38] [Server thread/INFO]: Xninja left the game
+[11:15:01] [User Authenticator #11/INFO]: UUID of player Xninja is 6dfa9176-b533-3ce1-8bb4-7107014223c4
+[11:15:01] [Server thread/INFO]: Xninja joined the game
+[11:15:01] [Server thread/INFO]: Xninja[/100.68.194.90:60402] logged in with entity id 18303 at ([world]-439.0102484572619, 72.5625, 395.0976931012694)
+[11:15:08] [User Authenticator #11/INFO]: UUID of player BlueNigga16 is ea188f7b-d3dd-3943-ac52-8a77321ba7a2
+[11:15:10] [Server thread/INFO]: BlueNigga16 joined the game
+[11:15:10] [Server thread/INFO]: BlueNigga16[/100.118.81.90:51820] logged in with entity id 18341 at ([world]-452.42275986811177, 72.58973754340258, 392.17612176358574)
+[11:19:34] [Async Chat Thread - #26/INFO]: [Not Secure] <Dawood1421> sleep na karna
+[11:22:37] [Server thread/INFO]: Xninja fell from a high place
+[11:22:58] [Server thread/INFO]: BlueNigga16 was kicked due to keepalive timeout!
+[11:22:58] [Server thread/INFO]: BlueNigga16 lost connection: Timed out
+[11:22:58] [Server thread/INFO]: BlueNigga16 left the game
+[11:23:37] [User Authenticator #12/INFO]: UUID of player BlueNigga16 is ea188f7b-d3dd-3943-ac52-8a77321ba7a2
+[11:23:38] [Server thread/INFO]: BlueNigga16 joined the game
+[11:23:38] [Server thread/INFO]: BlueNigga16[/100.118.81.90:51866] logged in with entity id 22600 at ([world]-592.1856888158611, 64.0, 404.25683134866387)
+[11:24:10] [Server thread/INFO]: BlueNigga16 was kicked due to keepalive timeout!
+[11:24:10] [Server thread/INFO]: BlueNigga16 lost connection: Timed out
+[11:24:10] [Server thread/INFO]: BlueNigga16 left the game
+[11:24:40] [User Authenticator #13/INFO]: UUID of player BlueNigga16 is ea188f7b-d3dd-3943-ac52-8a77321ba7a2
+[11:24:41] [Server thread/INFO]: BlueNigga16 joined the game
+[11:24:41] [Server thread/INFO]: BlueNigga16[/100.118.81.90:51873] logged in with entity id 22925 at ([world]-578.2283073213312, 64.0, 398.6583482654792)
+[11:24:41] [Netty Epoll IO #2/WARN]: Failed to deliver packet, sending fallback clientbound/minecraft:system_chat
+io.netty.channel.StacklessClosedChannelException
+	at io.netty.channel.AbstractChannel.close(ChannelPromise)(Unknown Source) ~[netty-transport-4.2.7.Final.jar:4.2.7.Final]
+[11:24:41] [Server thread/INFO]: HassanSan lost connection: Timed out
+[11:24:41] [Server thread/INFO]: HassanSan left the game
+[11:24:45] [Async Chat Thread - #28/INFO]: [Not Secure] <Dawood1421> so jap
+[11:25:01] [Async Chat Thread - #28/INFO]: [Not Secure] <Dawood1421> soo jao
+[11:25:13] [Server thread/INFO]: BlueNigga16 was kicked due to keepalive timeout!
+[11:25:13] [Server thread/INFO]: BlueNigga16 lost connection: Timed out
+[11:25:13] [Server thread/INFO]: BlueNigga16 left the game
+[11:25:52] [Async Chat Thread - #28/INFO]: [Not Secure] <Xninja> hasan
+[11:25:55] [Async Chat Thread - #28/INFO]: [Not Secure] <Xninja> a gya?
+[11:25:58] [User Authenticator #14/INFO]: UUID of player BlueNigga16 is ea188f7b-d3dd-3943-ac52-8a77321ba7a2
+[11:25:59] [Server thread/INFO]: BlueNigga16 joined the game
+[11:25:59] [Server thread/INFO]: BlueNigga16[/100.118.81.90:51884] logged in with entity id 23348 at ([world]-589.1178094725054, 64.0, 402.946026426596)
+[11:30:39] [Async Chat Thread - #30/INFO]: [Not Secure] <BlueNigga16> bridge no. 2 done
+[11:35:12] [Server thread/INFO]: Xninja was slain by BlueNigga16
+[11:35:16] [Async Chat Thread - #32/INFO]: [Not Secure] <Xninja> wow
+[11:35:20] [Async Chat Thread - #32/INFO]: [Not Secure] <BlueNigga16> gomenna
+[11:35:39] [Async Chat Thread - #32/INFO]: [Not Secure] <BlueNigga16> idhar ni aane ka
+[11:35:47] [User Authenticator #15/INFO]: UUID of player HassanSan is 57bdbb74-5637-3919-90e2-57e40b4b0a7a
+[11:35:48] [Server thread/INFO]: HassanSan joined the game
+[11:35:48] [Server thread/INFO]: HassanSan[/100.73.124.28:3615] logged in with entity id 26264 at ([world]-440.21160342309923, 72.5625, 395.69999998807907)
+[11:36:37] [Server thread/INFO]: Xninja was slain by BlueNigga16
+[11:37:14] [Server thread/INFO]: BlueNigga16 fell from a high place
+[11:38:02] [Async Chat Thread - #34/INFO]: [Not Secure] <HassanSan> niggas spider spawner ka banana ya skeleton
+[11:38:14] [Async Chat Thread - #34/INFO]: [Not Secure] <Xninja> items gather kr liye
+[11:42:16] [Server thread/INFO]: BlueNigga16 fell from a high place
+[11:43:16] [Async Chat Thread - #36/INFO]: [Not Secure] <HassanSan> ahmed
+[11:43:20] [Async Chat Thread - #36/INFO]: [Not Secure] <Xninja> hn
+[11:43:23] [Async Chat Thread - #36/INFO]: [Not Secure] <HassanSan> samaan le kar coordinates par aa
+[11:43:32] [Async Chat Thread - #36/INFO]: [Not Secure] <Xninja> bata
+[11:43:35] [Async Chat Thread - #36/INFO]: [Not Secure] <HassanSan> ladders bohot ziyadah lana
+[11:43:40] [Async Chat Thread - #37/INFO]: [Not Secure] <Xninja> 2 stack
+[11:43:49] [Async Chat Thread - #37/INFO]: [Not Secure] <HassanSan> -502 xx 375
+[11:45:08] [Async Chat Thread - #38/INFO]: [Not Secure] <HassanSan> wood bhi ziyadah sa lana
+[11:46:08] [Async Chat Thread - #40/INFO]: [Not Secure] <Xninja> aur kuch?
+[11:46:23] [Async Chat Thread - #40/INFO]: [Not Secure] <HassanSan> message cgeck kar
+[11:46:26] [Async Chat Thread - #40/INFO]: [Not Secure] <HassanSan> ye banana
+[11:47:57] [Async Chat Thread - #42/INFO]: [Not Secure] <HassanSan> sun ab mine kar sube
+[11:48:05] [Async Chat Thread - #42/INFO]: [Not Secure] <Xninja> ab mai uper kaise jaon
+[11:48:09] [Async Chat Thread - #42/INFO]: [Not Secure] <HassanSan> 4 blocks tall ye jo marker lagae
+[11:48:18] [Async Chat Thread - #42/INFO]: [Not Secure] <HassanSan> wo baad me jana
+[11:48:24] [Async Chat Thread - #42/INFO]: [Not Secure] <HassanSan> me neeche mine kar raha
+[11:48:59] [Async Chat Thread - #42/INFO]: [Not Secure] <Xninja> 1 block mine karna in each direction?
+[11:48:59] [Async Chat Thread - #42/INFO]: [Not Secure] <HassanSan> hamara ghar kis taraf he?
+[11:49:19] [Async Chat Thread - #42/INFO]: [Not Secure] <HassanSan> hm']
+[11:49:25] [Async Chat Thread - #42/INFO]: [Not Secure] <HassanSan> wasiq
+[11:49:32] [Async Chat Thread - #42/INFO]: [Not Secure] <BlueNigga16> sai hai qadar?
+[11:49:40] [Async Chat Thread - #42/INFO]: [Not Secure] <HassanSan> tu hamare base ki taraf he?
+[11:49:41] [Async Chat Thread - #42/INFO]: [Not Secure] <Dawood1421> hmm
+[11:49:52] [Async Chat Thread - #42/INFO]: [Not Secure] <Xninja> not sure
+[11:49:53] [Async Chat Thread - #42/INFO]: [Not Secure] <BlueNigga16> main qadar ke ghar pe greenery laga rha
+[11:50:52] [Async Chat Thread - #42/INFO]: [Not Secure] <BlueNigga16> ghore pe bs aik banda beth skta?
+[11:51:08] [Async Chat Thread - #42/INFO]: [Not Secure] <Dawood1421> hm
+[11:51:13] [Server thread/WARN]: BlueNigga16 was kicked for floating too long!
+[11:51:13] [Server thread/INFO]: BlueNigga16 lost connection: Flying is not enabled on this server
+[11:51:13] [Server thread/INFO]: BlueNigga16 left the game
+[11:51:30] [User Authenticator #16/INFO]: UUID of player BlueNigga16 is ea188f7b-d3dd-3943-ac52-8a77321ba7a2
+[11:51:30] [Server thread/INFO]: BlueNigga16 joined the game
+[11:51:30] [Server thread/INFO]: BlueNigga16[/100.118.81.90:52057] logged in with entity id 31864 at ([world]-554.3677186503945, 67.30148497097174, 365.64110488329493)
+[11:52:06] [Async Chat Thread - #42/INFO]: [Not Secure] <HassanSan> ni ni ni
+[11:52:11] [Async Chat Thread - #42/INFO]: [Not Secure] <HassanSan> nakar mine
+[11:52:21] [Async Chat Thread - #42/INFO]: [Not Secure] <HassanSan> bas
+[11:52:25] [Async Chat Thread - #42/INFO]: [Not Secure] <Xninja> ok
+[11:52:47] [Async Chat Thread - #42/INFO]: [Not Secure] <Xninja> chest mai saman rakha
+[11:52:48] [Async Chat Thread - #42/INFO]: [Not Secure] <BlueNigga16> ye hole kisne cover kia
+[11:53:23] [Async Chat Thread - #42/INFO]: [Not Secure] <BlueNigga16> ????
+[11:53:32] [Async Chat Thread - #42/INFO]: [Not Secure] <HassanSan> ahmed 2 block deep rrom
+[11:53:47] [Async Chat Thread - #42/INFO]: [Not Secure] <Xninja> iske neeche?
+[11:53:58] [Async Chat Thread - #42/INFO]: [Not Secure] <HassanSan> hm room ko 2 block neeche
+[11:54:11] [Async Chat Thread - #42/INFO]: [Not Secure] <HassanSan> wood de
+[11:54:21] [Async Chat Thread - #42/INFO]: [Not Secure] <Xninja> chest mai
+[11:54:37] [Async Chat Thread - #42/INFO]: [Not Secure] <HassanSan> fuck wood ni he?
+[11:54:49] [Async Chat Thread - #42/INFO]: [Not Secure] <Xninja> nope
+[11:54:59] [Async Chat Thread - #42/INFO]: [Not Secure] <HassanSan> wasiq
+[11:55:14] [Async Chat Thread - #42/INFO]: [Not Secure] <HassanSan> yaar wood le aata
+[11:56:54] [Async Chat Thread - #44/INFO]: [Not Secure] <Xninja> pickaxe bhi le ayin
+[11:56:59] [Async Chat Thread - #44/INFO]: [Not Secure] <Xninja> meri tutne wali
+[11:57:43] [Async Chat Thread - #44/INFO]: [Not Secure] <BlueNigga16> ye food dealer kon tga
+[11:57:46] [Async Chat Thread - #44/INFO]: [Not Secure] <BlueNigga16> deal krni
+[11:58:27] [Server thread/INFO]: BlueNigga16 was shot by Skeleton
+[11:59:05] [Async Chat Thread - #46/INFO]: [Not Secure] <HassanSan> ji wasiq
+[11:59:19] [Async Chat Thread - #46/INFO]: [Not Secure] <BlueNigga16> 5 diamonds 2 stacks steak cooked
+[11:59:32] [Async Chat Thread - #46/INFO]: [Not Secure] <HassanSan> 6
+[11:59:38] [Async Chat Thread - #46/INFO]: [Not Secure] <BlueNigga16> fuck of
+[11:59:47] [Async Chat Thread - #46/INFO]: [Not Secure] <HassanSan> mazzak kar rah
+[11:59:50] [Async Chat Thread - #46/INFO]: [Not Secure] <HassanSan> de 5
+[12:00:00] [Async Chat Thread - #46/INFO]: [Not Secure] <BlueNigga16> de main la ke deta
+[12:00:13] [Async Chat Thread - #46/INFO]: [Not Secure] <BlueNigga16> oi
+[12:00:17] [Async Chat Thread - #46/INFO]: [Not Secure] <BlueNigga16> ye chicken hai
+[12:00:25] [Async Chat Thread - #46/INFO]: [Not Secure] <HassanSan> ?
+[12:00:29] [Async Chat Thread - #46/INFO]: [Not Secure] <BlueNigga16> beef
+[12:00:39] [Async Chat Thread - #46/INFO]: [Not Secure] <HassanSan> nigga same he sare
+[12:00:54] [Async Chat Thread - #46/INFO]: [Not Secure] <HassanSan> beef ni he
+[12:01:01] [Async Chat Thread - #46/INFO]: [Not Secure] <BlueNigga16> 4 diamonds phir
+[12:01:10] [Async Chat Thread - #46/INFO]: [Not Secure] <HassanSan> rehne de
+[12:01:16] [Async Chat Thread - #46/INFO]: [Not Secure] <BlueNigga16> k
+[12:01:34] [Server thread/INFO]: HassanSan was blown up by Creeper
+[12:01:39] [Server thread/INFO]: BlueNigga16 was blown up by Creeper
+[12:03:09] [Async Chat Thread - #48/INFO]: [Not Secure] <HassanSan> dawood
+[12:03:16] [Async Chat Thread - #48/INFO]: [Not Secure] <HassanSan> ek kaam please karta
+[12:03:17] [Async Chat Thread - #48/INFO]: [Not Secure] <Dawood1421> ?
+[12:03:32] [Async Chat Thread - #48/INFO]: [Not Secure] <HassanSan> mere ghar ke cords to bata
+[12:03:47] [Server thread/INFO]: Dawood1421 issued server command: /execute in minecraft:overworld run tp @s -446.02 68.00 394.49 182.27 28.20
+[12:03:47] [Server thread/INFO]: [Dawood1421: Teleported Dawood1421 to -446.020000, 68.000000, 394.490000]
+[12:04:03] [Async Chat Thread - #48/INFO]: [Not Secure] <Dawood1421> -446.02 68.00 394.49
+[12:04:20] [Async Chat Thread - #48/INFO]: [Not Secure] <HassanSan> ye mere ghar ke?
+[12:04:49] [Server thread/INFO]: Dawood1421 issued server command: /gamerule keep_inventory true
+[12:04:49] [Server thread/INFO]: [Dawood1421: Gamerule keep_inventory is now set to: true]
+[12:07:17] [Async Chat Thread - #50/INFO]: [Not Secure] <Xninja> mujhe bata kya krna
+[12:08:18] [Async Chat Thread - #52/INFO]: [Not Secure] <HassanSan> roof ko flat kar
+[12:08:35] [Async Chat Thread - #52/INFO]: [Not Secure] <HassanSan> bas jaha me hu is jaga ko ni
+[12:09:22] [Async Chat Thread - #52/INFO]: [Not Secure] <HassanSan> in do rows ko bas ni
+[12:09:40] [Async Chat Thread - #52/INFO]: [Not Secure] <HassanSan> nigga ni
+[12:09:43] [Async Chat Thread - #52/INFO]: [Not Secure] <HassanSan> place karke
+[12:09:53] [Async Chat Thread - #52/INFO]: [Not Secure] <Xninja> konsi 2 row
+[12:10:07] [Server thread/INFO]: Unknown or incomplete command. See below for error
+//<--[HERE]
+[12:10:07] [Async Chat Thread - #52/INFO]: [Not Secure] <HassanSan> jo tune tora use fill kar
+[12:10:24] [Async Chat Thread - #52/INFO]: [Not Secure] <HassanSan> ye 2 rows tall he baki flat
+[12:10:28] [Server thread/INFO]: A player is required to run this command here
+[12:10:54] [Async Chat Thread - #52/INFO]: [Not Secure] <HassanSan> sai he
+[12:11:27] [Async Chat Thread - #52/INFO]: [Not Secure] <HassanSan> ye extra blocks ko khatam karde
+[12:12:52] [Async Chat Thread - #54/INFO]: [Not Secure] <Xninja> now wot?
+[12:13:08] [Async Chat Thread - #54/INFO]: [Not Secure] <HassanSan> ye bas ek row sign laga
+[12:13:28] [Async Chat Thread - #54/INFO]: [Not Secure] <Xninja> konsi row pr
+[12:13:30] [Async Chat Thread - #54/INFO]: [Not Secure] <HassanSan> wo wali
+[12:13:41] [Server thread/INFO]: BlueNigga16 burned to death
+[12:13:57] [Async Chat Thread - #54/INFO]: [Not Secure] <Xninja> dign de
+[12:15:09] [Async Chat Thread - #56/INFO]: [Not Secure] <HassanSan> signs ke har block ke upar water source
+[12:17:10] [Async Chat Thread - #58/INFO]: [Not Secure] <HassanSan> jaha jaha pani ni mine kar
+[12:17:41] [Async Chat Thread - #58/INFO]: [Not Secure] <HassanSan> pani he?
+[12:17:51] [Server thread/INFO]: BlueNigga16 has made the advancement [Oh Shiny]
+[12:18:23] [Async Chat Thread - #58/INFO]: [Not Secure] <HassanSan> ruk ab ek sec
+[12:19:38] [Async Chat Thread - #60/INFO]: [Not Secure] <HassanSan> yaar video dekh kar continue kar
+[12:19:50] [Async Chat Thread - #60/INFO]: [Not Secure] <Xninja> ok
+[12:21:02] [Server thread/INFO]: BlueNigga16 tried to swim in lava
+[12:22:24] [Server thread/INFO]: BlueNigga16 lost connection: Disconnected
+[12:22:24] [Server thread/INFO]: BlueNigga16 left the game
+[12:28:23] [User Authenticator #17/INFO]: UUID of player BlueNigga16 is ea188f7b-d3dd-3943-ac52-8a77321ba7a2
+[12:28:23] [Server thread/INFO]: BlueNigga16 joined the game
+[12:28:23] [Server thread/INFO]: BlueNigga16[/100.118.81.90:52231] logged in with entity id 43896 at ([world]-605.5, 78.0, -229.5)
+[12:29:44] [Server thread/INFO]: BlueNigga16 tried to swim in lava to escape Magma Cube
+[12:30:03] [Async Chat Thread - #62/INFO]: [Not Secure] <BlueNigga16> parkour
+[12:30:18] [Server thread/WARN]: BlueNigga16 moved too quickly! 10.278572097311837,0.975575911786315,2.3828183413455974
+[12:31:18] [Server thread/INFO]: BlueNigga16 burned to death
+[12:31:33] [Async Chat Thread - #64/INFO]: [Not Secure] <BlueNigga16> tsk
+[12:31:36] [Async Chat Thread - #64/INFO]: [Not Secure] <Dawood1421> glass hai kisi k pass
+[12:31:41] [Async Chat Thread - #64/INFO]: [Not Secure] <BlueNigga16> lag parkour ni krne de rha
+[12:31:57] [Server thread/INFO]: BlueNigga16 was kicked due to keepalive timeout!
+[12:31:57] [Server thread/INFO]: BlueNigga16 lost connection: Timed out
+[12:31:57] [Server thread/INFO]: BlueNigga16 left the game
+[12:32:12] [Async Chat Thread - #64/INFO]: [Not Secure] <HassanSan> iron
+[12:32:36] [User Authenticator #18/INFO]: UUID of player BlueNigga16 is ea188f7b-d3dd-3943-ac52-8a77321ba7a2
+[12:32:37] [Server thread/INFO]: BlueNigga16 joined the game
+[12:32:37] [Server thread/INFO]: BlueNigga16[/100.118.81.90:52253] logged in with entity id 45649 at ([world]-605.5, 78.0, -229.5)
+[12:32:59] [Async Chat Thread - #64/INFO]: [Not Secure] <HassanSan> tune hopper ghalat lagae the
+[12:33:08] [Server thread/INFO]: BlueNigga16 was kicked due to keepalive timeout!
+[12:33:08] [Server thread/INFO]: BlueNigga16 lost connection: Timed out
+[12:33:08] [Server thread/INFO]: BlueNigga16 left the game
+[12:34:01] [User Authenticator #19/INFO]: UUID of player BlueNigga16 is ea188f7b-d3dd-3943-ac52-8a77321ba7a2
+[12:34:02] [Server thread/INFO]: BlueNigga16 joined the game
+[12:34:02] [Server thread/INFO]: BlueNigga16[/100.118.81.90:52309] logged in with entity id 46074 at ([world]-605.5, 78.0, -229.5)
+[12:34:24] [Async Chat Thread - #66/INFO]: [Not Secure] <HassanSan> me aata
+[12:34:34] [Server thread/INFO]: BlueNigga16 was kicked due to keepalive timeout!
+[12:34:34] [Server thread/INFO]: BlueNigga16 lost connection: Timed out
+[12:34:34] [Server thread/INFO]: BlueNigga16 left the game
+[12:35:25] [User Authenticator #20/INFO]: UUID of player BlueNigga16 is ea188f7b-d3dd-3943-ac52-8a77321ba7a2
+[12:35:26] [Server thread/INFO]: BlueNigga16 joined the game
+[12:35:26] [Server thread/INFO]: BlueNigga16[/100.118.81.90:52398] logged in with entity id 46604 at ([world_nether]-88.85951503805757, 43.0, -23.5)
+[12:35:58] [Server thread/INFO]: BlueNigga16 was kicked due to keepalive timeout!
+[12:35:58] [Server thread/INFO]: BlueNigga16 lost connection: Timed out
+[12:35:58] [Server thread/INFO]: BlueNigga16 left the game
+[12:36:45] [User Authenticator #21/INFO]: UUID of player BlueNigga16 is ea188f7b-d3dd-3943-ac52-8a77321ba7a2
+[12:36:45] [Server thread/INFO]: BlueNigga16 joined the game
+[12:36:45] [Server thread/INFO]: BlueNigga16[/100.118.81.90:52405] logged in with entity id 46964 at ([world_nether]-73.56599261443367, 44.0, 9.08487679360094)
+[12:40:18] [Server thread/INFO]: BlueNigga16 tried to swim in lava
+[12:40:29] [Async Chat Thread - #68/INFO]: [Not Secure] <Xninja> mubrakan
+[12:40:35] [Async Chat Thread - #68/INFO]: [Not Secure] <Xninja> bana dia xp farm
+[12:43:42] [Server thread/INFO]: Dawood1421 issued server command: /give Dawood1421 minecraft:villager_spawn_egg
+[12:43:42] [Server thread/INFO]: [Dawood1421: Gave 1 [Villager Spawn Egg] to Dawood1421]
+[12:43:50] [Server thread/INFO]: Villager Villager['Villager'/33979, uuid='abed11e9-41b1-419c-9463-2a0547e6bb4d', l='ServerLevel[world]', x=-473.67, y=64.00, z=222.33, cpos=[-30, 13], tl=51074, v=true] died, message: 'Villager was slain by Dawood1421'
+[12:43:52] [Async Chat Thread - #70/INFO]: [Not Secure] <HassanSan> ahmed ab ham tax lagae ge
+[12:43:58] [Async Chat Thread - #70/INFO]: [Not Secure] <HassanSan> torcges khatam ki?
+[12:43:59] [Async Chat Thread - #70/INFO]: [Not Secure] <Dawood1421> igger
+[12:44:06] [Async Chat Thread - #71/INFO]: [Not Secure] <Xninja> han
+[12:44:11] [Server thread/INFO]: BlueNigga16 tried to swim in lava
+[12:44:12] [Async Chat Thread - #71/INFO]: [Not Secure] <Xninja> work kr raaha
+[12:44:13] [Async Chat Thread - #71/INFO]: [Not Secure] <Dawood1421> villagers pe tagra tax lagna
+[12:44:51] [Async Chat Thread - #71/INFO]: [Not Secure] <HassanSan> lahhers where?
+[12:44:58] [Async Chat Thread - #71/INFO]: [Not Secure] <Xninja> chest
+[12:45:02] [Async Chat Thread - #71/INFO]: [Not Secure] <HassanSan> dawood apke liye thora hi
+[12:45:03] [Server thread/INFO]: Dawood1421 issued server command: /give Dawood1421 minecraft:villager_spawn_egg
+[12:45:03] [Server thread/INFO]: [Dawood1421: Gave 1 [Villager Spawn Egg] to Dawood1421]
+[12:45:10] [Server thread/INFO]: Villager Villager['Villager'/50254, uuid='91640abf-c171-4a4f-9daf-fb1d18339662', l='ServerLevel[world]', x=-473.30, y=66.00, z=222.30, cpos=[-30, 13], tl=786, v=true] died, message: 'Villager was slain by Dawood1421'
+[12:45:43] [Server thread/INFO]: BlueNigga16 tried to swim in lava
+[12:46:12] [Async Chat Thread - #72/INFO]: [Not Secure] <HassanSan> laga phir tu
+[12:46:34] [Server thread/INFO]: BlueNigga16 tried to swim in lava to escape Ghast
+[12:48:20] [Server thread/INFO]: Xninja was blown up by Creeper
+[12:49:11] [Server thread/INFO]: Xninja was doomed to fall by Creeper
+[12:51:18] [Async Chat Thread - #74/INFO]: [Not Secure] <HassanSan> ahmed ladders le kar kaha chale geya?
+[12:52:10] [Async Chat Thread - #74/INFO]: [Not Secure] <HassanSan> ahmed?
+[12:52:26] [Server thread/INFO]: BlueNigga16 has made the advancement [Those Were the Days]
+[12:53:30] [Async Chat Thread - #76/INFO]: [Not Secure] <Xninja> washroom gya tha
+[12:53:32] [Server thread/INFO]: BlueNigga16 fell from a high place
+[12:59:16] [Server thread/INFO]: Xninja was blown up by Creeper
+[12:59:30] [Async Chat Thread - #78/INFO]: [Not Secure] <Xninja> hasan tu kidhr
+[13:01:12] [Async Chat Thread - #80/INFO]: [Not Secure] <HassanSan> dawood ise kehte investment
+[13:02:48] [Async Chat Thread - #82/INFO]: [Not Secure] <Dawood1421> heavy tax lage ga
+[13:02:53] [Server thread/INFO]: BlueNigga16 was slain by Piglin Brute
+[13:02:53] [Async Chat Thread - #82/INFO]: [Not Secure] <HassanSan> fletcher se flint liya take fletching table bana kar aur sticks bechu
+[13:02:55] [Async Chat Thread - #82/INFO]: [Not Secure] <Dawood1421> kisse?
+[13:03:17] [Async Chat Thread - #82/INFO]: [Not Secure] <HassanSan> tere se ab tak ek breeder ni bana?
+[13:03:35] [Async Chat Thread - #82/INFO]: [Not Secure] <Dawood1421> harami koi unemployedbanda hi i tha
+[13:03:39] [Async Chat Thread - #82/INFO]: [Not Secure] <Dawood1421> ni tha
+[13:03:45] [Server thread/INFO]: BlueNigga16 tried to swim in lava
+[13:03:47] [Async Chat Thread - #82/INFO]: [Not Secure] <HassanSan> tu khud se bana raha?
+[13:03:59] [Server thread/INFO]: Xninja tried to swim in lava
+[13:04:04] [Async Chat Thread - #82/INFO]: [Not Secure] <HassanSan> bc pehle bohot ziyadah bed to laga take spwan ho sake
+[13:04:05] [Async Chat Thread - #82/INFO]: [Not Secure] <Dawood1421> muge pehle manual wala bana na para
+[13:04:18] [Async Chat Thread - #82/INFO]: [Not Secure] <Dawood1421> bed k begar kam karta ye
+[13:04:31] [Async Chat Thread - #82/INFO]: [Not Secure] <HassanSan> kitne babies bane ab tak?
+[13:04:37] [Async Chat Thread - #83/INFO]: [Not Secure] <Dawood1421> 2
+[13:04:40] [Server thread/INFO]: BlueNigga16 lost connection: Disconnected
+[13:04:40] [Server thread/INFO]: BlueNigga16 left the game
+[13:04:45] [Async Chat Thread - #82/INFO]: [Not Secure] <HassanSan> laura hi he phir tu
+[13:04:47] [User Authenticator #22/INFO]: UUID of player BlueNigga16 is ea188f7b-d3dd-3943-ac52-8a77321ba7a2
+[13:04:48] [Server thread/INFO]: BlueNigga16 joined the game
+[13:04:48] [Server thread/INFO]: BlueNigga16[/100.118.81.90:52509] logged in with entity id 58769 at ([world]-2.8697770858435643, 133.0, -8.307034976949396)
+[13:04:59] [Async Chat Thread - #82/INFO]: [Not Secure] <Dawood1421> jab bare ho ge uper agaye ge
+[13:05:09] [Async Chat Thread - #82/INFO]: [Not Secure] <HassanSan> is sari jaga ko flat karte aur acha sa banate
+[13:05:10] [Async Chat Thread - #83/INFO]: [Not Secure] <Dawood1421> nigerabhi to chalu kia
+[13:06:02] [Server thread/INFO]: BlueNigga16 lost connection: Disconnected
+[13:06:02] [Server thread/INFO]: BlueNigga16 left the game
+[13:06:17] [User Authenticator #23/INFO]: UUID of player BlueNigga16 is ea188f7b-d3dd-3943-ac52-8a77321ba7a2
+[13:06:18] [Server thread/INFO]: BlueNigga16 joined the game
+[13:06:18] [Server thread/INFO]: BlueNigga16[/100.118.81.90:52518] logged in with entity id 59182 at ([world]5.431970210020477, 133.0, -7.44890999082752)
+[13:08:10] [Async Chat Thread - #84/INFO]: [Not Secure] <Xninja> hassan ladders laga li?
+[13:08:20] [Async Chat Thread - #84/INFO]: [Not Secure] <HassanSan> ni
+[13:08:22] [Async Chat Thread - #84/INFO]: [Not Secure] <BlueNigga16> is se ghatia nether maine ni dekha
+[13:08:26] [Async Chat Thread - #84/INFO]: [Not Secure] <HassanSan> me soch raha
+[13:08:39] [Async Chat Thread - #84/INFO]: [Not Secure] <HassanSan> thora land par ladders banate aur tunnel banate
+[13:08:41] [Server thread/INFO]: BlueNigga16 tried to swim in lava
+[13:09:18] [Server thread/INFO]: BlueNigga16 was kicked due to keepalive timeout!
+[13:09:18] [Server thread/INFO]: BlueNigga16 lost connection: Timed out
+[13:09:18] [Server thread/INFO]: BlueNigga16 left the game
+[13:09:34] [User Authenticator #24/INFO]: UUID of player BlueNigga16 is ea188f7b-d3dd-3943-ac52-8a77321ba7a2
+[13:09:35] [Server thread/INFO]: BlueNigga16 joined the game
+[13:09:35] [Server thread/INFO]: BlueNigga16[/100.118.81.90:52534] logged in with entity id 60917 at ([world]-112.10544794511875, 115.7531999805212, 4.699999988079071)
+[13:10:08] [Async Chat Thread - #86/INFO]: [Not Secure] <Xninja> farm mai chal
+[13:10:17] [Async Chat Thread - #86/INFO]: [Not Secure] <Xninja> mujhe yaad nahi ladders kahan thi
+[13:10:21] [Async Chat Thread - #86/INFO]: [Not Secure] <Xninja> xp farm mai
+[13:11:12] [Server thread/INFO]: BlueNigga16 was kicked due to keepalive timeout!
+[13:11:12] [Server thread/INFO]: BlueNigga16 lost connection: Timed out
+[13:11:12] [Server thread/INFO]: BlueNigga16 left the game
+[13:11:23] [User Authenticator #25/INFO]: UUID of player BlueNigga16 is ea188f7b-d3dd-3943-ac52-8a77321ba7a2
+[13:11:23] [Server thread/INFO]: BlueNigga16 joined the game
+[13:11:23] [Server thread/INFO]: BlueNigga16[/100.118.81.90:52548] logged in with entity id 61679 at ([world]-307.47946081252206, 110.0, 113.69999998807907)
+[13:11:56] [Server thread/INFO]: BlueNigga16 was kicked due to keepalive timeout!
+[13:11:56] [Server thread/INFO]: BlueNigga16 lost connection: Timed out
+[13:11:56] [Server thread/INFO]: BlueNigga16 left the game
+[13:12:13] [User Authenticator #25/INFO]: UUID of player BlueNigga16 is ea188f7b-d3dd-3943-ac52-8a77321ba7a2
+[13:12:14] [Server thread/INFO]: BlueNigga16 joined the game
+[13:12:14] [Server thread/INFO]: BlueNigga16[/100.118.81.90:52553] logged in with entity id 62009 at ([world]-381.7528537848403, 66.17675927506424, 155.41301732856914)
+[13:13:47] [Async Chat Thread - #88/INFO]: [Not Secure] <BlueNigga16> ill be back
+[13:13:53] [Async Chat Thread - #88/INFO]: [Not Secure] <Dawood1421> xd
+[13:14:03] [Async Chat Thread - #88/INFO]: [Not Secure] <BlueNigga16> ye books to leke hi jani
+[13:14:05] [Async Chat Thread - #88/INFO]: [Not Secure] <BlueNigga16> jo ho jaye
+[13:14:19] [Async Chat Thread - #88/INFO]: [Not Secure] <Dawood1421> ban gaya xp farm?
+[13:14:29] [Async Chat Thread - #88/INFO]: [Not Secure] <HassanSan> hm
+[13:14:39] [Async Chat Thread - #88/INFO]: [Not Secure] <Xninja> ban to gya but gum ho gya
+[13:14:41] [Async Chat Thread - #88/INFO]: [Not Secure] <Dawood1421> iski deal check kar
+[13:14:45] [Async Chat Thread - #88/INFO]: [Not Secure] <Xninja> mil nahi raha
+[13:15:02] [Async Chat Thread - #88/INFO]: [Not Secure] <HassanSan> nigga mene mark to koya
+[13:15:19] [Async Chat Thread - #88/INFO]: [Not Secure] <Xninja> wo spwaner ke uper hai
+[13:15:23] [Async Chat Thread - #88/INFO]: [Not Secure] <HassanSan> ni
+[13:16:27] [Server thread/INFO]: Xninja was shot by Skeleton
+[13:17:04] [Server thread/INFO]: BlueNigga16 was kicked due to keepalive timeout!
+[13:17:04] [Server thread/INFO]: BlueNigga16 lost connection: Timed out
+[13:17:04] [Server thread/INFO]: BlueNigga16 left the game
+[13:17:17] [Async Chat Thread - #90/INFO]: [Not Secure] <Dawood1421> kidher hai xp farm
+[13:17:36] [User Authenticator #26/INFO]: UUID of player BlueNigga16 is ea188f7b-d3dd-3943-ac52-8a77321ba7a2
+[13:17:37] [Server thread/INFO]: BlueNigga16 joined the game
+[13:17:37] [Server thread/INFO]: BlueNigga16[/100.118.81.90:52683] logged in with entity id 64226 at ([world]-479.4106772440582, 63.0, 320.9417803074706)
+[13:18:11] [Server thread/INFO]: BlueNigga16 was kicked due to keepalive timeout!
+[13:18:11] [Server thread/INFO]: BlueNigga16 lost connection: Timed out
+[13:18:11] [Server thread/INFO]: BlueNigga16 left the game
+[13:18:13] [Async Chat Thread - #90/INFO]: [Not Secure] <Dawood1421> ye to bad hu
+[13:18:22] [User Authenticator #26/INFO]: UUID of player BlueNigga16 is ea188f7b-d3dd-3943-ac52-8a77321ba7a2
+[13:18:23] [Server thread/INFO]: BlueNigga16 joined the game
+[13:18:23] [Server thread/INFO]: BlueNigga16[/100.118.81.90:52688] logged in with entity id 64371 at ([world]-480.86363035682115, 63.5110526760905, 324.18864410272687)
+[13:18:23] [Async Chat Thread - #90/INFO]: [Not Secure] <HassanSan> blocks de
+[13:18:38] [Async Chat Thread - #90/INFO]: [Not Secure] <HassanSan> dawood
+[13:18:44] [Async Chat Thread - #90/INFO]: [Not Secure] <HassanSan> faltu blocks de
+[13:18:48] [Async Chat Thread - #90/INFO]: [Not Secure] <HassanSan> ahmed yaar idhar aa
+[13:20:56] [Async Chat Thread - #92/INFO]: [Not Secure] <HassanSan> yaar kiya kar raha he
+[13:21:02] [Async Chat Thread - #92/INFO]: [Not Secure] <Xninja> kya
+[13:21:09] [Server thread/INFO]: Xninja lost connection: Disconnected
+[13:21:09] [Server thread/INFO]: Xninja left the game
+[13:21:43] [Async Chat Thread - #92/INFO]: [Not Secure] <Dawood1421> sai kar raha tha harami
+[13:21:48] [Server thread/INFO]: BlueNigga16 lost connection: Disconnected
+[13:21:48] [Server thread/INFO]: BlueNigga16 left the game
+[13:21:55] [User Authenticator #27/INFO]: UUID of player BlueNigga16 is ea188f7b-d3dd-3943-ac52-8a77321ba7a2
+[13:21:55] [Server thread/INFO]: BlueNigga16 joined the game
+[13:21:55] [Server thread/INFO]: BlueNigga16[/100.118.81.90:52707] logged in with entity id 65389 at ([world]-467.52945277571644, 65.0, 235.69999998807907)
+[13:22:30] [Server thread/INFO]: BlueNigga16 was kicked due to keepalive timeout!
+[13:22:30] [Server thread/INFO]: BlueNigga16 lost connection: Timed out
+[13:22:30] [Server thread/INFO]: BlueNigga16 left the game
+[13:22:53] [User Authenticator #27/INFO]: UUID of player BlueNigga16 is ea188f7b-d3dd-3943-ac52-8a77321ba7a2
+[13:22:53] [Server thread/INFO]: BlueNigga16 joined the game
+[13:22:53] [Server thread/INFO]: BlueNigga16[/100.118.81.90:52715] logged in with entity id 65580 at ([world]-475.36621009835426, 65.0, 238.09265956986064)
+[13:23:10] [Async Chat Thread - #94/INFO]: [Not Secure] <HassanSan> yaar kisne chera ise sai chal rahatha pehle
+[13:23:19] [Server thread/WARN]: BlueNigga16 moved wrongly!
+[13:25:56] [Server thread/INFO]: BlueNigga16 was slain by HassanSan
+[13:26:05] [Async Chat Thread - #96/INFO]: [Not Secure] <BlueNigga16> kya masla hai?
+[13:26:11] [Async Chat Thread - #96/INFO]: [Not Secure] <HassanSan> lag check kar raha tha
+[13:26:19] [Async Chat Thread - #96/INFO]: [Not Secure] <BlueNigga16> bhaar me ja kutte]
+[13:26:28] [Async Chat Thread - #96/INFO]: [Not Secure] <BlueNigga16> tujhe bhi tax ki chul honi
+[13:26:36] [Server thread/INFO]: HassanSan has made the advancement [Take Aim]
+[13:26:55] [Async Chat Thread - #96/INFO]: [Not Secure] <HassanSan> yaar ye itna maze daar ni
+[13:27:07] [Server thread/INFO]: BlueNigga16 was shot by Skeleton
+[13:27:23] [Async Chat Thread - #96/INFO]: [Not Secure] <HassanSan> wo jo bara sa hopper jesa hota wo banata
